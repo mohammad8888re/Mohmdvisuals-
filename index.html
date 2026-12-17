@@ -187,11 +187,11 @@ I specialize in fast-paced, story-driven edits — mainly Instagram Reels — de
   <div class="pf-group reveal">
     <h3 class="editable" contenteditable="false">Talking Head</h3>
     <button class="pf-upload" onclick="uploadVideo('talkinghead')" style="display: inline-block;">+ Add Video</button>
-    <div class="pf-grid" id="grid-talkinghead"><div class="pf-static"><div class="pf-mcard"><div class="pf-media"><video src="videos/th1.mp4" muted="" loop="" playsinline="" autoplay="" onclick="handlePfVideoClick(event,this)"></video></div>
+    <div class="pf-grid" id="grid-talkinghead"><div class="pf-static"><div class="pf-mcard"><div class="pf-media"><video src="th1.mp4" muted="" loop="" playsinline="" autoplay="" onclick="handlePfVideoClick(event,this)"></video></div>
     <div class="pf-body"><h4>Project</h4><p></p></div>
-    <button class="pf-del" onclick="removeVideo('talkinghead',0)" style="display: inline-block;">حذف</button></div><div class="pf-mcard"><div class="pf-media"><video src="videos/th2.mp4" muted="" loop="" playsinline="" autoplay="" onclick="handlePfVideoClick(event,this)"></video></div>
+    <button class="pf-del" onclick="removeVideo('talkinghead',0)" style="display: inline-block;">حذف</button></div><div class="pf-mcard"><div class="pf-media"><video src="th2.mp4" muted="" loop="" playsinline="" autoplay="" onclick="handlePfVideoClick(event,this)"></video></div>
     <div class="pf-body"><h4>Project</h4><p></p></div>
-    <button class="pf-del" onclick="removeVideo('talkinghead',1)" style="display: inline-block;">حذف</button></div><div class="pf-mcard"><div class="pf-media"><video src="videos/th3.mp4" muted="" loop="" playsinline="" autoplay="" onclick="handlePfVideoClick(event,this)"></video></div>
+    <button class="pf-del" onclick="removeVideo('talkinghead',1)" style="display: inline-block;">حذف</button></div><div class="pf-mcard"><div class="pf-media"><video src="th3.mp4" muted="" loop="" playsinline="" autoplay="" onclick="handlePfVideoClick(event,this)"></video></div>
     <div class="pf-body"><h4>Project</h4><p></p></div>
     <button class="pf-del" onclick="removeVideo('talkinghead',2)" style="display: inline-block;">حذف</button></div></div></div>
   </div>
@@ -248,7 +248,7 @@ function copyEmail(ev, el){
     }).catch(()=>{});
   }
 }
-let portfolioData = {"talkinghead": [{"url":"videos/th1.mp4","title":"Project","desc":""},{"url":"videos/th2.mp4","title":"Project","desc":""},{"url":"videos/th3.mp4","title":"Project","desc":""},{"url":"videos/th4.mp4","title":"Project","desc":""},{"url":"videos/th5.mp4","title":"Project","desc":""},{"url":"videos/th6.mp4","title":"Project","desc":""},{"url":"videos/th7.mp4","title":"Project","desc":""},{"url":"videos/th8.mp4","title":"Project","desc":""},{"url":"videos/th9.mp4","title":"Project","desc":""}], "voiceover": [{"url":"videos/vo1.mp4","title":"Project","desc":""},{"url":"videos/vo2.mp4","title":"Project","desc":""},{"url":"videos/vo3.mp4","title":"Project","desc":""},{"url":"videos/vo4.mp4","title":"Project","desc":""}]};
+let portfolioData = {"talkinghead": [{"url":"th1.mp4","title":"Project","desc":""},{"url":"th2.mp4","title":"Project","desc":""},{"url":"th3.mp4","title":"Project","desc":""},{"url":"th4.mp4","title":"Project","desc":""},{"url":"th5.mp4","title":"Project","desc":""},{"url":"th6.mp4","title":"Project","desc":""},{"url":"th7.mp4","title":"Project","desc":""},{"url":"th8.mp4","title":"Project","desc":""},{"url":"th9.mp4","title":"Project","desc":""}], "voiceover": [{"url":"vo1.mp4","title":"Project","desc":""},{"url":"vo2.mp4","title":"Project","desc":""},{"url":"vo3.mp4","title":"Project","desc":""},{"url":"vo4.mp4","title":"Project","desc":""}]};
 let editMode = false;
 let assetsApi=null, artifactApi=null, userApi=null;
 const pfDir = {talkinghead:'ltr', voiceover:'rtl'};
